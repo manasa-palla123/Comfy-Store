@@ -428,3 +428,235 @@
 .product-header .nav-icons .profile-btn {
     color: #292b1b;
 }
+/* Footer */
+
+.comfy-footer {
+    background-color: #f5f1e9;
+    color: #77756d;
+    border-top: 3px solid #9b7046;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.7fr 1fr 1.4fr;
+    gap: 35px;
+    padding: 40px 5%;
+    align-items: start;
+}
+
+/* Brand Section */
+
+.footer-brand {
+    text-align: left;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 30px;
+    color: #292b1b;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+/* Footer Headings */
+
+.footer-container h3 {
+    color: #292b1b;
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    position: relative;
+    text-align: left;
+    width: fit-content;
+}
+
+.footer-container h3::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 2px;
+    background-color: #9b7046;
+    left: 0;
+    bottom: -9px;
+}
+
+/* Social Icons */
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.social-icons a {
+    width: 36px;
+    height: 36px;
+    background-color: #e8e1d5;
+    color: #292b1b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #9b7046;
+    color: white;
+}
+
+/* Explore Section */
+
+.footer-explore ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-explore li {
+    margin-bottom: 13px;
+}
+
+.footer-explore a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #77756d;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-explore a:hover {
+    color: #9b7046;
+}
+
+/* Contact Section */
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.footer-contact i {
+    color: #9b7046;
+    width: 18px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* Newsletter Section */
+
+.footer-newsletter p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.footer-newsletter form {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #ddd5c8;
+    border-radius: 25px;
+    padding: 4px;
+}
+
+.footer-newsletter input {
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 9px 12px;
+    color: #292b1b;
+    font-size: 13px;
+}
+
+.footer-newsletter input::placeholder {
+    color: #99958c;
+}
+
+.footer-newsletter button {
+    background-color: #9b7046;
+    color: white;
+    border: none;
+    border-radius: 22px;
+    padding: 10px 17px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.footer-newsletter button:hover {
+    background-color: #795533;
+}
+
+/* Copyright Section */
+
+.footer-bottom {
+    border-top: 1px solid #e1dace;
+    text-align: center;
+    padding: 17px 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #77756d;
+    font-size: 13px;
+}
+
+.footer-bottom span {
+    color: #9b7046;
+}
+/* ABOUT BANNER */
+
+.about-banner {
+    background-color: #eef3f7;
+    padding: 20px 5%;
+}
+
+.about-banner h1 {
+    color: #607f9b;
+    font-size: 40px;
+    font-weight: normal;
+}
+/* OUR HISTORY */
+
+.history-section {
+    background-color: white;
+    padding: 70px 15%;
+    text-align: center;
+}
+
+.history-section h2 {
+    color: #142e46;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.history-section h2 span {
+    color: #bd6330;
+    margin-right: 10px;
+}
+
+.history-section p {
+    color: #607f9b;
+    font-size: 17px;
+    line-height: 2;
+    text-align: left;
+}
