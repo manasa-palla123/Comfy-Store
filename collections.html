@@ -36,8 +36,29 @@
                     Sign Up
                 </a>
             </div>
-        </div>
-            <a href="#">🛒</a>
+            <button class="btn cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#shoppingCart" aria-controls="shoppingCart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+            <!-- CART OFFCANVAS -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="shoppingCart" aria-labelledby="shoppingCartLabel">
+                <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="shoppingCartLabel">
+                    Your Bag
+                </h5>
+                <button type="button" class="btn-close " data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="cart-empty">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                <h4>Your Cart Is Empty</h4>
+                <p>
+                    Looks like you haven't added anything to your bag yet.
+                </p>
+                <a href="./collections.html" class="btn continue-shopping">
+                    Continue Shopping
+                </a>
+                </div>
+            </div>
         </div>
         </nav>
     </header>
@@ -405,5 +426,6 @@
         <p>© 2026 <span>Comfy.</span> All Rights Reserved.</p>
     </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

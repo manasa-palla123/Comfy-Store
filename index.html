@@ -27,14 +27,13 @@
             <div class="dropdown-menu dropdown-menu-end p-3">
                 <h5>Welcome To Comfy</h5>
                 <p>Sign in for a better experience</p>
-                <a href="#" class="btn btn-outline-secondary w-100 mb-2"
-                    data-bs-toggle="modal" data-bs-target="#loginModal">
+                <button class="btn btn-outline-secondary w-100 mb-2" data-bs-toggle="modal" data-bs-target="#accountModal">
                     Login
-                </a>
-                <a href="#" class="btn btn-warning w-100">
-                    <i class="fa-solid fa-user-plus"></i>
+                </button>
+
+                <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#accountModal">
                     Sign Up
-                </a>
+                </button>
             </div>
             <button class="btn cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#shoppingCart" aria-controls="shoppingCart">
                 <i class="fa-solid fa-cart-shopping"></i>
@@ -77,6 +76,102 @@
             </a>
         </div>
     </header> 
+    <!-- ACCOUNT MODAL -->
+    <div class="modal fade" id="accountModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content account-modal">
+            <div class="row g-0">
+                <!-- LEFT IMAGE SECTION -->
+                <div class="col-md-5 account-left">
+                    <div class="account-overlay">
+                        <h1>Comfy</h1>
+                        <p>Join our community and make every room feel like home.</p>
+                        <ul>
+                            <li>✓ Exclusive Member Offers</li>
+                            <li>✓ Early Access To New Collections</li>
+                            <li>✓ Faster Checkout</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- RIGHT FORM SECTION -->
+                <div class="col-md-7 account-right">
+                    <button type="button" class="btn-close account-close"
+                        data-bs-dismiss="modal"></button>
+                    <!-- LOGIN / SIGNUP TABS -->
+                    <ul class="nav nav-pills account-tabs" role="tablist">
+                        <li class="nav-item">
+                            <button class="nav-link active"
+                                data-bs-toggle="pill"
+                                data-bs-target="#loginTab"
+                                type="button">
+                                Login
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link"
+                                data-bs-toggle="pill"
+                                data-bs-target="#signupTab"
+                                type="button">
+                                Sign Up
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <!-- LOGIN FORM -->
+                        <div class="tab-pane fade show active" id="loginTab">
+                            <h2>Welcome Back</h2>
+                            <p>Login to continue shopping your favourite pieces.</p>
+                            <form>
+                                <label>Email</label>
+                                <input type="email" class="form-control"
+                                    placeholder="you@example.com" required>
+
+                                <label>Password</label>
+                                <input type="password" class="form-control"
+                                    placeholder="Your password" required>
+
+                                <button type="submit" class="account-submit">
+                                    LOGIN →
+                                </button>
+                            </form>
+                            <p class="account-switch">
+                                Don't have an account?
+                                <a href="#" data-bs-toggle="pill" data-bs-target="#signupTab">Sign up</a>
+                            </p>
+                        </div>
+                        <!-- SIGNUP FORM -->
+                        <div class="tab-pane fade" id="signupTab">
+                            <h2>Create Account</h2>
+                            <p>It only takes a minute to join Comfy.</p>
+                            <form>
+                                <label>Full Name</label>
+                                <input type="text" class="form-control"
+                                    placeholder="Jane Doe" required>
+                                <label>Email</label>
+                                <input type="email" class="form-control"
+                                    placeholder="you@example.com" required>
+                                <label>Password</label>
+                                <input type="password" class="form-control"
+                                    placeholder="At least 6 characters" required>
+                                <label>Confirm Password</label>
+                                <input type="password" class="form-control"
+                                    placeholder="Confirm your password" required>
+                                <button type="submit" class="account-submit">
+                                    CREATE ACCOUNT →
+                                </button>
+                            </form>
+                            <p class="account-switch">
+                                Already have an account?
+                                <a href="#" data-bs-toggle="pill"
+                                    data-bs-target="#loginTab">Login</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
     <br><br>
     <section class="featured-products">
         <h2>Featured Products</h2>
